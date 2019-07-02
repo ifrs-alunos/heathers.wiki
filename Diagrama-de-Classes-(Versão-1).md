@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/KeziaMacedo12/Requisitos-Funcionais-/master/Diagrama%20de%20classe%20UML%20(6).jpeg)
