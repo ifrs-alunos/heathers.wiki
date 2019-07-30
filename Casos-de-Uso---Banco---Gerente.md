@@ -1,0 +1,1 @@
+![Gerente](https://i.ibb.co/41SbBnT/gerentecaso.jpg)
