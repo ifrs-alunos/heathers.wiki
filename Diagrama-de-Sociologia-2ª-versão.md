@@ -1,1 +1,0 @@
-![diagrama](https://ibb.co/x1SL98f)
